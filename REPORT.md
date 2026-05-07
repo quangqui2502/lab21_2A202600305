@@ -2,7 +2,7 @@
 
 **Học viên**: Trần Quang Quí — 2A202600305
 **Ngày nộp**: 2026-05-08
-**Submission option**: A (lightweight ZIP)
+**Submission option**: B (GitHub + HuggingFace Hub)
 
 ---
 
@@ -14,6 +14,7 @@
 - **GPU**: Tesla T4 (Google Colab Free), 14.56 GB VRAM khả dụng
 - **Framework**: Unsloth 2026.5.2 + TRL SFTTrainer + PEFT, fp16 (T4 không hỗ trợ bf16)
 - **Hyperparameters chung**: 3 epochs, cosine LR schedule, lr=2e-4, warmup_ratio=0.10, effective batch size = 8 (1 × grad_accum 8), optim=`adamw_8bit`, gradient checkpointing bật, `target_modules=["q_proj","v_proj"]`
+- **HF Hub link**: https://huggingface.co/quangqui2502/qwen2.5-3b-vi-lab21-r16
 - **Training cost**: ~$0.07 (~11.9 phút tổng cộng @ ~$0.35/hr T4)
 
 ---
